@@ -1,9 +1,8 @@
-
       h1 { 
         font-family:  Didot, serif;
         background-color: #000000;
         padding: 50px;
-        text-align: center; color: #fff; font-size: 60px;
+        text-align: center; color: #fff; font-size: 70px;
         margin: 0px;
       }
       body {
@@ -32,11 +31,13 @@
         font-family: "Poppins", serif;
         margin: 30px;
         padding: 10px;
-        font-size: 19px; color: #c22026; letter-spacing: 1px;
+        font-size: 20px; color: #c22026; letter-spacing: 1px;
       }
       h2,h3,h4 {
         font-family: Poppins, serif;
         color: #c22026; letter-spacing: 1px;
+        font-size: 20px;
+        padding: 10px;
       }
       main img {
         width: 100%;
@@ -232,7 +233,7 @@
       }
       /*large magazine title*/
       .hyper-footer .footer-logo {
-        font-family: "Didot", serif;
+        font-family: "Didot", serif, regular; 
         font-size: clamp(50px, 20vw, 160px);
         font-weight: 900;
         letter-spacing: -3px;
@@ -285,7 +286,7 @@
         }
       }
       .hyper-footer .footer-logo {
-        font-size: clamp(35px, 10vw, 65px);
+        font-size: clamp(30px, 5vw, 70px);
         letter-spacing: -1px;
       }
       .hyper-footer .footer-social {
@@ -571,6 +572,51 @@
     padding: 20px;
     margin: 30px auto;
 }
+.issue-slider {
+    position: relative;
+}
+
+.slider-prev,
+.slider-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.slider-prev {
+    left: 15px;
+}
+
+.slider-next {
+    right: 15px;
+}
+
+.slider-prev:hover,
+.slider-next:hover {
+    background-color: #C22026;
+    color: white;
+}
+.issue-slide,
+.issue-slide:visited {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.issue-slide span {
+    color: #ffffff;
+}
+.issue-slide:hover span {
+    color: #C22026;
+}
 /* WEEK 12 - FIX 1: RESPONSIVE BANNER */
 
 @media (max-width: 600px) {
@@ -696,7 +742,7 @@
 
 .subscribe-section h2 {
     font-family: "Didot", serif;
-    font-size: clamp(40px, 6vw, 75px);
+    font-size: clamp(29px, 4vw, 55px);
     color: #000;
     margin: 20px 0;
 }
@@ -746,4 +792,157 @@
 
 .subscribe-form button:hover {
     background-color: #8f151b;
+}
+/* ABOUT US - HYPERMODA */
+
+.about-page {
+    background-color: #f0ede5;
+}
+
+.about-header h1 {
+    font-family: Didot, serif;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: clamp(35px, 8vw, 90px);
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.about-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.about-banner {
+    width: 100%;
+    height: clamp(220px, 40vw, 550px);
+    object-fit: cover;
+    display: block;
+}
+
+.about-intro {
+    padding: 50px 6%;
+}
+
+.about-page h2 {
+    font-family: Didot, serif;
+    font-size: clamp(30px, 5vw, 55px);
+    color: #C22026;
+    margin: 0 0 20px;
+}
+
+.about-page h3 {
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    color: #000000;
+}
+
+.about-page p {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    letter-spacing: 0;
+    padding: 0;
+}
+
+/* PHOTO COLLAGE */
+
+.about-collage {
+    background-color: #C22026;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 70px 8%;
+}
+
+.about-collage img {
+    width: 25%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    background-color: #ffffff;
+    padding: 8px 8px 25px;
+    box-sizing: border-box;
+    box-shadow: 3px 5px 12px rgba(0,0,0,0.2);
+}
+
+.about-collage img:nth-child(1) {
+    transform: rotate(-6deg);
+}
+
+.about-collage img:nth-child(2) {
+    transform: rotate(4deg);
+}
+
+.about-collage img:nth-child(3) {
+    transform: rotate(-8deg);
+}
+
+.about-collage img:nth-child(4) {
+    transform: rotate(5deg);
+}
+
+.about-collage img:nth-child(5) {
+    transform: rotate(-3deg);
+}
+
+.about-collage h3 {
+    width: 100%;
+    text-align: right;
+    font-family: Didot, serif;
+    font-style: italic;
+    font-size: 32px;
+    color: #ffffff;
+}
+
+/* THE HYPERMODA GIRL */
+
+.about-girl {
+    text-align: center;
+    padding: 80px 8%;
+}
+
+.about-girl p {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.about-footer {
+    background-color: #000000;
+    padding: 35px;
+    text-align: center;
+}
+
+.about-footer a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        padding: 30px 20px;
+    }
+    .about-collage {
+        padding: 40px 20px;
+        gap: 20px;
+    }
+    .about-collage img {
+        width: 40%;
+    }
+    .about-collage h3 {
+        font-size: 24px;
+    }
+    .about-girl {
+        padding: 40px 20px;
+    }
+    .about-page p {
+        font-size: 14px;
+    }
 }
