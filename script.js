@@ -49,7 +49,7 @@ if (menuButton && navLinks) {
     const isOpen = navLinks.classList.toggle("open");
     menuButton.setAttribute("aria-expanded", isOpen);
     menuButton.setAttribute ("aria-label", isOpen ? "close navigation" : "open navigation");
-    menuButton.textContent = isOpen ? "X" : "☰";
+    menuButton.textContent = isOpen ? "\u2715" : "\u2630"
 
   }); 
 }
