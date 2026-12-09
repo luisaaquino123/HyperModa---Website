@@ -3,7 +3,7 @@
         font-family:  Didot, serif;
         background-color: #000000;
         padding: 50px;
-        text-align: center; color: #fff; font-size: 70px;
+        text-align: center; color: #fff; font-size: 60px;
         margin: 0px;
       }
       body {
@@ -21,7 +21,7 @@
         font-family: "IBM plex mono", monospace;
         margin: 0px;
         padding: 30px;
-        font-size: 19px; color: #000000; letter-spacing: 2px;
+        font-size: 17px; color: #000000; letter-spacing: 2px;
         
       }
       main {
@@ -32,7 +32,7 @@
         font-family: "Poppins", serif;
         margin: 30px;
         padding: 10px;
-        font-size: 20px; color: #c22026; letter-spacing: 1px;
+        font-size: 19px; color: #c22026; letter-spacing: 1px;
       }
       h2,h3,h4 {
         font-family: Poppins, serif;
@@ -232,7 +232,7 @@
       }
       /*large magazine title*/
       .hyper-footer .footer-logo {
-        font-family: "Poppins", sans-serif;
+        font-family: "Didot", serif;
         font-size: clamp(50px, 20vw, 160px);
         font-weight: 900;
         letter-spacing: -3px;
